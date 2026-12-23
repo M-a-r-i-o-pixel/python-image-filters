@@ -1,5 +1,5 @@
 #this library works well with PIL module
-#this library contains operations for individual pixel and multiple pixels operations
+#this library contains operations for individual and multiple pixels
 def normalize_channel(c):
     if not type(c) is type(3):
         return False
