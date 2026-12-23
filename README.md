@@ -1,3 +1,2 @@
-Only the filters.py file is required for pixel operations/
-The rest is for testing and experimenting with .
-Have fun :)
+Only the filters.py file is required for pixel operations.
+The rest of the files are serving only for examples and testing purposes.
